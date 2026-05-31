@@ -1,0 +1,20 @@
+{
+  "name": "Saffron Garden — Familienrestaurant",
+  "short_name": "Saffron Garden",
+  "description": "Authentische Küche aus dem Mittleren Osten & Asien in Berlin",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fdfaf6",
+  "theme_color": "#e8622a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["food", "restaurants"],
+  "lang": "de"
+}
